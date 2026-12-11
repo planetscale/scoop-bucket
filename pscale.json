@@ -1,26 +1,26 @@
 {
-    "version": "0.362.0",
+    "version": "0.363.0",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/planetscale/cli/releases/download/v0.362.0/pscale_0.362.0_windows_386.zip",
+            "url": "https://github.com/planetscale/cli/releases/download/v0.363.0/pscale_0.363.0_windows_386.zip",
             "bin": [
                 "pscale.exe"
             ],
-            "hash": "611e4a2e5498536b942a6c00bfac784cf1139a81302a194eb0b6d3e5dc6393ca"
+            "hash": "551e6e9c3bddda78e4cd4059e025b3c9f4ae27516e823f157fcd761c029a0472"
         },
         "64bit": {
-            "url": "https://github.com/planetscale/cli/releases/download/v0.362.0/pscale_0.362.0_windows_amd64.zip",
+            "url": "https://github.com/planetscale/cli/releases/download/v0.363.0/pscale_0.363.0_windows_amd64.zip",
             "bin": [
                 "pscale.exe"
             ],
-            "hash": "fbaac483cd2af49a29832d110e20fc7e3c2c0f09b39b1329639db72c44157c63"
+            "hash": "d93da632f32430158fb3fdd86c6c42aeef91fdab8b85e89f5c345d47f4af42da"
         },
         "arm64": {
-            "url": "https://github.com/planetscale/cli/releases/download/v0.362.0/pscale_0.362.0_windows_arm64.zip",
+            "url": "https://github.com/planetscale/cli/releases/download/v0.363.0/pscale_0.363.0_windows_arm64.zip",
             "bin": [
                 "pscale.exe"
             ],
-            "hash": "27b63267af3a4cdf2239df1d150a71fdc3038f208d938f1140781da1a2775be6"
+            "hash": "51fa730e1948feed8dcf447b5a77c26a192d8fcd6a1080d35a279ce5a2357e0e"
         }
     },
     "homepage": "https://github.com/planetscale/cli",
